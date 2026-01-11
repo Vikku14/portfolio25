@@ -1,0 +1,781 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Vivek Sharma - Sr. Software Developer with 5+ years of experience in Django, Angular, FastAPI, AWS Serverless, Kafka, GraphQL, Docker, and AI Applications">
+    <meta name="keywords" content="Sr. Software Developer, Django, Angular, FastAPI, AWS, Python, Full Stack Developer, AI Applications">
+    <meta name="author" content="Vivek Sharma">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Vivek Sharma - Sr. Software Developer Portfolio">
+    <meta property="og:description" content="Sr. Software Developer with 5+ years of experience, Specialized in Django, Angular, FastAPI, AWS Serverless, Kafka, GraphQL, Docker, and AI Applications">
+    
+    <title>Vivek Sharma - Sr. Software Developer</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- SVG Gradient Definition for Circular Progress -->
+    <svg width="0" height="0" style="position: absolute;">
+        <defs>
+            <linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" style="stop-color:#6366f1;stop-opacity:1" />
+                <stop offset="50%" style="stop-color:#8b5cf6;stop-opacity:1" />
+                <stop offset="100%" style="stop-color:#ec4899;stop-opacity:1" />
+            </linearGradient>
+        </defs>
+    </svg>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">VS</div>
+            <ul class="nav-menu">
+                <li><a href="#hero" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Dynamic Background -->
+    <div class="dynamic-bg">
+        <canvas id="three-canvas"></canvas>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="hero" class="section hero-section">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-intro">
+                    <div class="greeting-text">
+                        <span class="greeting-word">Building</span>
+                        <span class="greeting-word">Innovative</span>
+                        <span class="greeting-word">Solutions</span>
+                    </div>
+                </div>
+                <h1 class="hero-title">
+                    <span class="name-first">Vivek</span>
+                    <span class="name-last">Sharma</span>
+                </h1>
+                <div class="hero-subtitle-container">
+                    <p class="hero-subtitle">
+                        <span class="subtitle-text">Senior Software Developer</span>
+                        <span class="subtitle-underline"></span>
+                    </p>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">5+</span>
+                        <span class="stat-label">Years Experience</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">15+</span>
+                        <span class="stat-label">Projects</span>
+                    </div>
+                </div>
+                <p class="hero-description">
+                    Full-stack developer specializing in Django, Angular, FastAPI, AWS, AI Applications & Microservices
+                </p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">Get In Touch</a>
+                    <a href="#projects" class="btn btn-secondary">View Projects</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about-section">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-layout">
+                    <!-- About Description -->
+                    <div class="about-description">
+                        <p>
+                            I am a Senior Software Developer with over 5 years of experience building scalable, high-performance applications. My expertise spans full-stack development, with a strong focus on Python-based backend systems, modern frontend frameworks, and cloud-native architectures. I specialize in designing and implementing microservices, serverless applications, and AI-powered solutions that drive business value.
+                        </p>
+                        <p>
+                            Throughout my career, I've led cross-functional teams of 5+ members, delivering impactful products that serve thousands of users. I'm passionate about writing clean, maintainable code and leveraging cutting-edge technologies to solve complex problems. My experience includes optimizing database queries that reduced response times by 95%, implementing GraphQL APIs for enhanced flexibility, and building AI applications using LangChain and OpenAI.
+                        </p>
+                    </div>
+
+                    <!-- Visual Stats Grid -->
+                    <div class="about-stats-grid">
+                    <div class="stat-card-large">
+                        <div class="stat-visual">
+                            <div class="stat-circle" data-percent="90">
+                                <svg class="stat-svg" viewBox="0 0 120 120">
+                                    <circle class="stat-circle-bg" cx="60" cy="60" r="50"></circle>
+                                    <circle class="stat-circle-progress" cx="60" cy="60" r="50"></circle>
+                                </svg>
+                                <span class="stat-percent">90%</span>
+                            </div>
+                        </div>
+                        <h4>Backend Expertise</h4>
+                        <p>Django • FastAPI • Microservices</p>
+                    </div>
+                    <div class="stat-card-large">
+                        <div class="stat-visual">
+                            <div class="stat-circle" data-percent="85">
+                                <svg class="stat-svg" viewBox="0 0 120 120">
+                                    <circle class="stat-circle-bg" cx="60" cy="60" r="50"></circle>
+                                    <circle class="stat-circle-progress" cx="60" cy="60" r="50"></circle>
+                                </svg>
+                                <span class="stat-percent">85%</span>
+                            </div>
+                        </div>
+                        <h4>Frontend Skills</h4>
+                        <p>Angular • TypeScript • Modern UI</p>
+                    </div>
+                    <div class="stat-card-large">
+                        <div class="stat-visual">
+                            <div class="stat-circle" data-percent="88">
+                                <svg class="stat-svg" viewBox="0 0 120 120">
+                                    <circle class="stat-circle-bg" cx="60" cy="60" r="50"></circle>
+                                    <circle class="stat-circle-progress" cx="60" cy="60" r="50"></circle>
+                                </svg>
+                                <span class="stat-percent">88%</span>
+                            </div>
+                        </div>
+                        <h4>Cloud & DevOps</h4>
+                        <p>AWS • Docker • CI/CD</p>
+                    </div>
+                    <div class="stat-card-large">
+                        <div class="stat-visual">
+                            <div class="stat-circle" data-percent="82">
+                                <svg class="stat-svg" viewBox="0 0 120 120">
+                                    <circle class="stat-circle-bg" cx="60" cy="60" r="50"></circle>
+                                    <circle class="stat-circle-progress" cx="60" cy="60" r="50"></circle>
+                                </svg>
+                                <span class="stat-percent">82%</span>
+                            </div>
+                        </div>
+                        <h4>AI & ML</h4>
+                        <p>LangChain • OpenAI • RAG</p>
+                    </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section skills-section">
+        <div class="container">
+            <h2 class="section-title">Skills & Technologies</h2>
+            <div class="skills-grid">
+                <div class="skill-category" data-category="languages">
+                    <div class="category-header">
+                        <h3 class="category-title">Languages</h3>
+                    </div>
+                    <ul class="skill-list">
+                        <li class="skill-list-item" data-proficiency="92">
+                            <span class="skill-bullet"></span>
+                            <span class="skill-text">Python</span>
+                            <span class="skill-proficiency">92%</span>
+                        </li>
+                        <li class="skill-list-item" data-proficiency="90">
+                            <span class="skill-bullet"></span>
+                            <span class="skill-text">CSS3</span>
+                            <span class="skill-proficiency">90%</span>
+                        </li>
+                        <li class="skill-list-item" data-proficiency="88">
+                            <span class="skill-bullet"></span>
+                            <span class="skill-text">JavaScript</span>
+                            <span class="skill-proficiency">88%</span>
+                        </li>
+                        <li class="skill-list-item" data-proficiency="85">
+                            <span class="skill-bullet"></span>
+                            <span class="skill-text">HTML5</span>
+                            <span class="skill-proficiency">85%</span>
+                        </li>
+                        <li class="skill-list-item" data-proficiency="85">
+                            <span class="skill-bullet"></span>
+                            <span class="skill-text">TypeScript</span>
+                            <span class="skill-proficiency">85%</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="skill-category" data-category="frameworks">
+                    <div class="category-header">
+                        <h3 class="category-title">Frameworks</h3>
+                    </div>
+                    <ul class="skill-list">
+                        <li class="skill-list-item" data-proficiency="90">
+                            <span class="skill-bullet"></span>
+                            <span class="skill-text">FastAPI</span>
+                            <span class="skill-proficiency">90%</span>
+                        </li>
+                        <li class="skill-list-item" data-proficiency="88">
+                            <span class="skill-bullet"></span>
+                            <span class="skill-text">Django</span>
+                            <span class="skill-proficiency">88%</span>
+                        </li>
+                        <li class="skill-list-item" data-proficiency="85">
+                            <span class="skill-bullet"></span>
+                            <span class="skill-text">Angular</span>
+                            <span class="skill-proficiency">85%</span>
+                        </li>
+                        <li class="skill-list-item" data-proficiency="80">
+                            <span class="skill-bullet"></span>
+                            <span class="skill-text">AWS SAM</span>
+                            <span class="skill-proficiency">80%</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="skill-category" data-category="databases">
+                    <div class="category-header">
+                        <h3 class="category-title">Databases</h3>
+                    </div>
+                    <ul class="skill-list">
+                        <li class="skill-list-item" data-proficiency="90">
+                            <span class="skill-bullet"></span>
+                            <span class="skill-text">PostgreSQL</span>
+                            <span class="skill-proficiency">90%</span>
+                        </li>
+                        <li class="skill-list-item" data-proficiency="85">
+                            <span class="skill-bullet"></span>
+                            <span class="skill-text">MongoDB</span>
+                            <span class="skill-proficiency">85%</span>
+                        </li>
+                        <li class="skill-list-item" data-proficiency="75">
+                            <span class="skill-bullet"></span>
+                            <span class="skill-text">Cassandra</span>
+                            <span class="skill-proficiency">75%</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="skill-category" data-category="cloud">
+                    <div class="category-header">
+                        <h3 class="category-title">Cloud</h3>
+                    </div>
+                    <ul class="skill-list">
+                        <li class="skill-list-item" data-proficiency="88">
+                            <span class="skill-bullet"></span>
+                            <span class="skill-text">AWS</span>
+                            <span class="skill-proficiency">88%</span>
+                        </li>
+                        <li class="skill-list-item" data-proficiency="85">
+                            <span class="skill-bullet"></span>
+                            <span class="skill-text">AWS Lambda</span>
+                            <span class="skill-proficiency">85%</span>
+                        </li>
+                        <li class="skill-list-item" data-proficiency="82">
+                            <span class="skill-bullet"></span>
+                            <span class="skill-text">DynamoDB</span>
+                            <span class="skill-proficiency">82%</span>
+                        </li>
+                        <li class="skill-list-item" data-proficiency="80">
+                            <span class="skill-bullet"></span>
+                            <span class="skill-text">S3</span>
+                            <span class="skill-proficiency">80%</span>
+                        </li>
+                        <li class="skill-list-item" data-proficiency="80">
+                            <span class="skill-bullet"></span>
+                            <span class="skill-text">API Gateway</span>
+                            <span class="skill-proficiency">80%</span>
+                        </li>
+                        <li class="skill-list-item" data-proficiency="78">
+                            <span class="skill-bullet"></span>
+                            <span class="skill-text">IAM</span>
+                            <span class="skill-proficiency">78%</span>
+                        </li>
+                        <li class="skill-list-item" data-proficiency="75">
+                            <span class="skill-bullet"></span>
+                            <span class="skill-text">EC2</span>
+                            <span class="skill-proficiency">75%</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="skill-category" data-category="ai">
+                    <div class="category-header">
+                        <h3 class="category-title">AI Applications</h3>
+                    </div>
+                    <ul class="skill-list">
+                        <li class="skill-list-item" data-proficiency="88">
+                            <span class="skill-bullet"></span>
+                            <span class="skill-text">OpenAI APIs</span>
+                            <span class="skill-proficiency">88%</span>
+                        </li>
+                        <li class="skill-list-item" data-proficiency="85">
+                            <span class="skill-bullet"></span>
+                            <span class="skill-text">LangChain</span>
+                            <span class="skill-proficiency">85%</span>
+                        </li>
+                        <li class="skill-list-item" data-proficiency="85">
+                            <span class="skill-bullet"></span>
+                            <span class="skill-text">Claude APIs</span>
+                            <span class="skill-proficiency">85%</span>
+                        </li>
+                        <li class="skill-list-item" data-proficiency="82">
+                            <span class="skill-bullet"></span>
+                            <span class="skill-text">RAG</span>
+                            <span class="skill-proficiency">82%</span>
+                        </li>
+                        <li class="skill-list-item" data-proficiency="80">
+                            <span class="skill-bullet"></span>
+                            <span class="skill-text">Prompt Engineering</span>
+                            <span class="skill-proficiency">80%</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="skill-category" data-category="deployment">
+                    <div class="category-header">
+                        <h3 class="category-title">Deployment</h3>
+                    </div>
+                    <ul class="skill-list">
+                        <li class="skill-list-item" data-proficiency="88">
+                            <span class="skill-bullet"></span>
+                            <span class="skill-text">Docker</span>
+                            <span class="skill-proficiency">88%</span>
+                        </li>
+                        <li class="skill-list-item" data-proficiency="85">
+                            <span class="skill-bullet"></span>
+                            <span class="skill-text">Jenkins</span>
+                            <span class="skill-proficiency">85%</span>
+                        </li>
+                        <li class="skill-list-item" data-proficiency="80">
+                            <span class="skill-bullet"></span>
+                            <span class="skill-text">Terraform</span>
+                            <span class="skill-proficiency">80%</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="skill-category" data-category="misc">
+                    <div class="category-header">
+                        <h3 class="category-title">Miscellaneous</h3>
+                    </div>
+                    <ul class="skill-list">
+                        <li class="skill-list-item" data-proficiency="88">
+                            <span class="skill-bullet"></span>
+                            <span class="skill-text">GraphQL</span>
+                            <span class="skill-proficiency">88%</span>
+                        </li>
+                        <li class="skill-list-item" data-proficiency="85">
+                            <span class="skill-bullet"></span>
+                            <span class="skill-text">Apache Kafka</span>
+                            <span class="skill-proficiency">85%</span>
+                        </li>
+                        <li class="skill-list-item" data-proficiency="85">
+                            <span class="skill-bullet"></span>
+                            <span class="skill-text">Pandas</span>
+                            <span class="skill-proficiency">85%</span>
+                        </li>
+                        <li class="skill-list-item" data-proficiency="82">
+                            <span class="skill-bullet"></span>
+                            <span class="skill-text">AWS MSK</span>
+                            <span class="skill-proficiency">82%</span>
+                        </li>
+                        <li class="skill-list-item" data-proficiency="80">
+                            <span class="skill-bullet"></span>
+                            <span class="skill-text">Celery</span>
+                            <span class="skill-proficiency">80%</span>
+                        </li>
+                        <li class="skill-list-item" data-proficiency="78">
+                            <span class="skill-bullet"></span>
+                            <span class="skill-text">Streamlit</span>
+                            <span class="skill-proficiency">78%</span>
+                        </li>
+                        <li class="skill-list-item" data-proficiency="75">
+                            <span class="skill-bullet"></span>
+                            <span class="skill-text">Scrapy</span>
+                            <span class="skill-proficiency">75%</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section experience-section">
+        <div class="container">
+            <h2 class="section-title">Experience</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div class="company-info">
+                                <h3 class="company-name">SoftProdigy System Solution Pvt. Ltd.</h3>
+                                <span class="duration">July 2024 - Present</span>
+                            </div>
+                            <a href="https://www.softprodigy.com" target="_blank" rel="noopener noreferrer" class="company-website-btn" title="Visit Company Website">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                    <polyline points="15 3 21 3 21 9"></polyline>
+                                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                                </svg>
+                            </a>
+                        </div>
+                        <p class="company-description">Full-Stack Developer specializing in Angular, FastAPI, and AI-powered applications</p>
+                        <div class="tech-tags">
+                            <span class="tech-tag">Angular</span>
+                            <span class="tech-tag">FastAPI</span>
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">TypeScript</span>
+                            <span class="tech-tag">LangChain</span>
+                            <span class="tech-tag">OpenAI</span>
+                            <span class="tech-tag">AWS Cognito</span>
+                            <span class="tech-tag">Streamlit</span>
+                            <span class="tech-tag">Pandas</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div class="company-info">
+                                <h3 class="company-name">Credenc</h3>
+                                <span class="duration">2+ years | 3 Products</span>
+                            </div>
+                            <a href="https://www.credenc.com" target="_blank" rel="noopener noreferrer" class="company-website-btn" title="Visit Company Website">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                    <polyline points="15 3 21 3 21 9"></polyline>
+                                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                                </svg>
+                            </a>
+                        </div>
+                        <p class="company-description">Developed scalable microservices architecture solutions for financial and educational platforms</p>
+                       
+                        <div class="tech-tags">
+                            <span class="tech-tag">AWS</span>
+                            <span class="tech-tag">SAM Framework</span>
+                            <span class="tech-tag">MSK</span>
+                            <span class="tech-tag">Django</span>
+                            <span class="tech-tag">Elasticsearch</span>
+                            <span class="tech-tag">Docker</span>
+                            <span class="tech-tag">EC2</span>
+                            <span class="tech-tag">Postgres</span>
+                            <span class="tech-tag">GraphQL</span>
+                            <span class="tech-tag">MongoDB</span>
+                            <span class="tech-tag">Cassandra</span>
+                            <span class="tech-tag">DynamoDB</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div class="company-info">
+                                <h3 class="company-name">Invoid</h3>
+                                <span class="duration">6 Months | 2 Products</span>
+                            </div>
+                            <a href="https://www.ycombinator.com/companies/invoid" target="_blank" rel="noopener noreferrer" class="company-website-btn" title="Visit Company Website">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                    <polyline points="15 3 21 3 21 9"></polyline>
+                                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                                </svg>
+                            </a>
+                        </div>
+                        <p class="company-description">Built B2B KYC solutions with live face verification and Digilocker integration</p>
+                        <div class="tech-tags">
+                            <span class="tech-tag">AWS</span>
+                            <span class="tech-tag">Flask</span>
+                            <span class="tech-tag">MongoDB</span>
+                            <span class="tech-tag">AWS Lambda</span>
+                            <span class="tech-tag">Jenkins</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div class="company-info">
+                                <h3 class="company-name">DRDO</h3>
+                                <span class="duration">6 Months | 1 Project</span>
+                            </div>
+                            <a href="https://www.drdo.gov.in" target="_blank" rel="noopener noreferrer" class="company-website-btn" title="Visit Company Website">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                    <polyline points="15 3 21 3 21 9"></polyline>
+                                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                                </svg>
+                            </a>
+                        </div>
+                        <p class="company-description">Automated academic database updates for Indian Origin Academicians across 4 major countries</p>
+                        <div class="tech-tags">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Scrapy</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3 class="company-name">2 Internships</h3>
+                            <span class="duration">1 Year | 2 Companies</span>
+                        </div>
+                        <p class="company-description">Developed e-commerce and educational platforms using Django and Oscar-Django framework</p>
+                        <div class="tech-tags">
+                            <span class="tech-tag">Django</span>
+                            <span class="tech-tag">Oscar-Django</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section projects-section">
+        <div class="container">
+            <h2 class="section-title">Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3 class="project-title">Fee Management System</h3>
+                        <span class="project-duration">3 Years</span>
+                    </div>
+                    <p class="project-description">
+                        Comprehensive fee tracking & payment platform for colleges with auto-pay, notifications & E-NACH integration
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">AWS EC2</span>
+                        <span class="tech-tag">AWS SAM Framework</span>
+                        <span class="tech-tag">Microservice Architecture</span>
+                        <span class="tech-tag">AWS MSK</span>
+                        <span class="tech-tag">Django</span>
+                        <span class="tech-tag">Celery</span>
+                        <span class="tech-tag">GraphQL</span>
+                        <span class="tech-tag">Postgres</span>
+                        <span class="tech-tag">MongoDB</span>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3 class="project-title">JAX</h3>
+                        <span class="project-duration">6 months</span>
+                    </div>
+                    <p class="project-description">
+                        Unit visibility & tracking system with Angular 19, AWS Cognito authentication
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">Angular 19</span>
+                        <span class="tech-tag">TypeScript</span>
+                        <span class="tech-tag">AWS Cognito</span>
+                        <span class="tech-tag">Fuse Angular Template</span>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3 class="project-title">AI Feature Listing Assistant</h3>
+                        <span class="project-duration">3 months</span>
+                    </div>
+                    <p class="project-description">
+                        LLM-powered system generating structured feature listings with effort estimates using LangChain & OpenAI
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">Langchain</span>
+                        <span class="tech-tag">OpenAI APIs</span>
+                        <span class="tech-tag">Prompt Engineering</span>
+                        <span class="tech-tag">Angular</span>
+                        <span class="tech-tag">FastAPI</span>
+                        <span class="tech-tag">Pandas</span>
+                        <span class="tech-tag">TypeScript</span>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3 class="project-title">Pharma Analytical Dashboard</h3>
+                        <span class="project-duration">3 months</span>
+                    </div>
+                    <p class="project-description">
+                        Drug pricing forecasting & trend analysis dashboard with multi-country cost comparison
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">Pandas</span>
+                        <span class="tech-tag">Streamlit</span>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3 class="project-title">Documenter</h3>
+                        <span class="project-duration">6 months</span>
+                    </div>
+                    <p class="project-description">
+                        AI-powered answer sheet grading with OCR, NLP analysis & personalized learning recommendations
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">Firebase</span>
+                        <span class="tech-tag">AWS S3</span>
+                        <span class="tech-tag">OpenAI APIs</span>
+                        <span class="tech-tag">AWS Lambda</span>
+                        <span class="tech-tag">Microservice Architecture</span>
+                        <span class="tech-tag">DynamoDB</span>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3 class="project-title">PrePaid Card (Flex-Credenc)</h3>
+                        <span class="project-duration">1.5 Years</span>
+                    </div>
+                    <p class="project-description">
+                        Android prepaid card app with top-ups, withdrawals & KYC verification using microservices architecture
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">AWS SAM Framework</span>
+                        <span class="tech-tag">Microservice Architecture</span>
+                        <span class="tech-tag">AWS MSK</span>
+                        <span class="tech-tag">Postgres</span>
+                        <span class="tech-tag">DynamoDB</span>
+                        <span class="tech-tag">Cassandra</span>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3 class="project-title">Course Aggregator</h3>
+                        <span class="project-duration">6 months</span>
+                    </div>
+                    <p class="project-description">
+                        Curated course platform aggregating Udemy, Udacity & Coursera with personalized learning paths
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">Django</span>
+                        <span class="tech-tag">3rd party APIs</span>
+                        <span class="tech-tag">Celery</span>
+                        <span class="tech-tag">Docker</span>
+                        <span class="tech-tag">Elasticsearch</span>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3 class="project-title">KYC Onboarding Solutions</h3>
+                        <span class="project-duration">3 months</span>
+                    </div>
+                    <p class="project-description">
+                        B2B KYC platform with live face verification & Digilocker integration for secure onboarding
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">Flask</span>
+                        <span class="tech-tag">AWS Lambda</span>
+                        <span class="tech-tag">Jenkins</span>
+                        <span class="tech-tag">Git</span>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3 class="project-title">DRDO Project</h3>
+                        <span class="project-duration">6 months</span>
+                    </div>
+                    <p class="project-description">
+                        Automated database system for 23K+ Indian Origin Academicians across USA, UK, Canada & Australia
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">Scrapy</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-intro">
+                    <h3 class="contact-headline">Let's Build Something Amazing Together</h3>
+                    <p class="contact-description">
+                        I'm always open to discussing new projects, creative ideas, or opportunities to be part of your vision. 
+                        Whether you have a question or just want to say hi, feel free to reach out!
+                    </p>
+                </div>
+                <div class="contact-card-container">
+                    <div class="contact-card-wrapper">
+                        <div class="contact-card">
+                            <div class="card-front">
+                                <div class="card-header">
+                                    <div class="card-chip"></div>
+                                    <div class="card-logo">VS</div>
+                                </div>
+                                <div class="card-main">
+                                    <div class="card-name">Vivek Sharma</div>
+                                    <div class="card-title">Senior Software Developer</div>
+                                    <div class="card-number-display">
+                                        <span class="card-label-small">Contact</span>
+                                        <span class="card-number">Let's Connect</span>
+                                    </div>
+                                </div>
+                               
+                            </div>
+                            <div class="card-back">
+                                <div class="card-stripe"></div>
+                                <div class="card-back-content">
+                                    <div class="back-section">
+                                        <div class="back-label">Email</div>
+                                        <a href="mailto:sharmavikku14@gmail.com" class="back-value">sharmavikku14@gmail.com</a>
+                                    </div>
+                                    <div class="back-section">
+                                        <div class="back-label">GitHub</div>
+                                        <a href="https://github.com/vikku14" target="_blank" rel="noopener noreferrer" class="back-value">github.com/vikku14</a>
+                                    </div>
+                                    <div class="back-section">
+                                        <div class="back-label">LinkedIn</div>
+                                        <a href="https://www.linkedin.com/in/vivek-the-boss/" target="_blank" rel="noopener noreferrer" class="back-value">linkedin.com/in/vivek-the-boss</a>
+                                    </div>
+                                   
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2025 Copyright: Vivek Sharma</p>
+                <div class="footer-links">
+                    <a href="https://vikku14.github.io/portfolio23/" target="_blank" rel="noopener noreferrer" class="footer-link">Previous Portfolio</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <!-- Three.js ES Module -->
+    <script type="importmap">
+    {
+        "imports": {
+            "three": "https://cdn.jsdelivr.net/npm/three@latest/build/three.module.js"
+        }
+    }
+    </script>
+    
+    <script src="js/utils.js"></script>
+    <script type="module" src="js/main.js"></script>
+    <script src="js/sections.js"></script>
+    <script src="js/skills.js"></script>
+</body>
+</html>
+
